@@ -1,0 +1,4 @@
+wall_mm,n_lower,n_upper,stl_cm3_pair,mass_g_pair,checks
+0.5,2,2,42.7540,114.58,PASS
+0.8,2,2,68.7531,184.26,PASS
+1.0,2,2,86.2304,231.10,PASS
