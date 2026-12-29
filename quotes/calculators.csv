@@ -1,0 +1,9 @@
+date_de,supplier,format,wall_mm,n_lower,n_upper,lower_lot_usd,upper_lot_usd,production_usd,shipping_de_usd,subtotal_usd,lower_dfm,upper_dfm
+2026-12-26,Unionfab,STEP,0.5,2,2,25.64,31.16,56.80,,56.80,thin 0.494 mm,thin 0.339 mm
+2026-12-26,Unionfab,STEP,0.8,2,2,41.22,49.78,91.00,,91.00,pass,thin 0.341 mm
+2026-12-26,Unionfab,STEP,1.0,2,2,51.70,62.50,114.20,,114.20,pass,pass
+2026-12-26,PCBWay,STEP,0.5,2,2,28.47,34.63,63.10,5.79,68.89,unconfirmed,unconfirmed
+2026-12-26,PCBWay,STEP,0.8,2,2,45.80,52.97,98.77,6.81,105.58,unconfirmed,unconfirmed
+2026-12-26,PCBWay,STEP,1.0,2,2,55.03,66.51,121.54,7.37,128.91,unconfirmed,unconfirmed
+2026-12-26,Unionfab,STL,0.5,2,2,25.90,31.56,57.46,,57.46,pass,thin 0.496 mm
+2026-12-26,Unionfab,STL,1.0,2,2,52.26,63.66,115.92,,115.92,pass,pass
