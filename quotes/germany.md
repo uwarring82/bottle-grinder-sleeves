@@ -2,7 +2,11 @@
 
 ## 3DZelle in Dortmund · PLA mit 1,0 mm Wandstärke
 
-**Stand der Anfrage** — Der Upload wurde vor Erhalt eines auswertbaren Sofortpreises unterbrochen. Der konkrete Preis für die Modelle ist offen. Die Schätzung beträgt 35,86 € mit Versand. Es wurde nichts bestellt.
+**Stand 29.12.2026** · Ein Modellpreis von 3DZelle steht aus. Die **35,86 €** für beide Mühlen sind eine Tarifschätzung einschließlich 6,99 € Hauszustellung. Es wurde nichts bestellt.
+
+[Beide STEP-Dateien als ZIP herunterladen](https://github.com/uwarring82/bottle-grinder-sleeves/raw/refs/heads/main/quotes/PLA-1mm-STEP.zip) · [Einzeldateien und STL-Alternativen](../models/1.0mm/) · [Kontakt bei 3DZelle](https://3dzelle.de/kontakt/)
+
+Für die Anfrage das Archiv entpacken und beide Modelle jeweils **zweimal** kalkulieren lassen. Das Archiv enthält ausschließlich die beiden unveränderten STEP-Dateien des [geprüften Modellstands](https://github.com/uwarring82/bottle-grinder-sleeves/tree/7bde6093f4f2912382c27c1715788429e0339903/models/1.0mm).
 
 | Modell im Maßstab 1:1, Einheit mm | Anzahl | Höhe je Teil | Volumen je Teil | PLA je Teil bei 1,24 g/cm³ |
 |---|---:|---:|---:|---:|
@@ -13,6 +17,12 @@
 Die beiden Dateitypen sind Alternativen. Für den [Konfigurator](https://3dzelle.de/3ddruck-starten/) genügt je ein Format. Vorgesehen sind einfarbiges Standard-PLA, unveränderte Skalierung und ein gemeinsamer Versand innerhalb Deutschlands. Die CAD-Wandstärke von 1,0 mm ist unabhängig von der Schichthöhe im Druck. Die Teile sind bereits hohl. Der große Innenraum muss offen bleiben.
 
 Für den Vergleich werden Bruttopreis, Versandkosten, mögliche Zuschläge für Stützen und technische Machbarkeit benötigt. Zu prüfen sind insbesondere die umlaufende Wand am Schulterbogen, die Rundheit des Körpers und zwei durchgehende Außenbahnen im Slicer. Eine Preisangabe allein bestätigt keine Passung.
+
+### Ergebnis des Konfiguratorversuchs am 29.12.2026
+
+Der Konfigurator erkannte beide STL-Dateien im Mehrfachimport. Er zeigte PLA, Weiß und 15 % Füllung als Voreinstellungen an. Die 3D-Vorschau meldete bei beiden Modellen `Error creating WebGL context`. Dasselbe trat beim Einzelimport von `lower-1.0mm.step` auf. In diesem Browser kam daher keine Preiskalkulation zustande. Das Ergebnis erlaubt keine Aussage zur Druckbarkeit. Die Dateiinhalte aller vier geprüften Exporte stimmten mit den Git-Blobs der veröffentlichten Modelle überein.
+
+Für die Druckfreigabe bleibt insbesondere die Wandstärke offen. Der [Preishinweis von 3DZelle](https://3dzelle.de/3d-druck-preise/) nennt 1,2 mm als Beispiel für eine materialsparende Wand. Das ist keine ausdrücklich ausgewiesene Mindestwandstärke. Die angefragte Geometrie soll mit 1,0 mm geprüft werden.
 
 ## PLA nach öffentlich angegebenen Tarifen
 
